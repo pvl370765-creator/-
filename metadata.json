@@ -1,0 +1,6 @@
+{
+  "name": "Telegram AI Bot Manager",
+  "description": "Telegram AI Bot with OpenAI/Gemini integration, /start command, context settings, and message history database logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
